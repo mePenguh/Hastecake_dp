@@ -1,0 +1,48 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipes": "hastecake:haste_cake"
+      }
+    },
+    "has_blaze_powder": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "blaze_powder"
+          }
+        ]
+      }
+    },
+    "has_haste_cake": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+            "items": [
+                {
+                    "items": "music_disc_bounce",
+                    "components": {
+                        "custom_data": {
+                            "hastecake": true
+                        }
+                    }
+                }
+            ]
+        }
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_blaze_powder",
+      "has_haste_cake"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "hastecake:haste_cake"
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "show_notification": true,
+  "category": "misc",
+  "pattern": [
+    " ab",
+    "cdc",
+    "efe"
+  ],
+  "key": {
+    "a": "minecraft:glow_berries",
+    "b": "minecraft:milk_bucket",
+    "c": "minecraft:sugar",
+    "d": "#minecraft:eggs",
+    "e": "minecraft:wheat",
+    "f": "minecraft:blaze_powder"
+  },
+  "result": {
+    "id": "minecraft:music_disc_bounce",
+    "components": {
+      "!minecraft:jukebox_playable": {},
+      "minecraft:max_stack_size": 16,
+      "minecraft:rarity": "common",
+      "minecraft:consumable": {
+        "consume_seconds": 1,
+        "animation": "eat",
+        "has_consume_particles": true,
+        "on_consume_effects": [
+          {
+            "type": "minecraft:apply_effects",
+            "effects": [
+              {
+                "id": "minecraft:haste",
+                "amplifier": 1,
+                "duration": 600,
+                "ambient": false,
+                "show_particles": true,
+                "show_icon": true
+              }
+            ]
+          }
+        ]
+      },
+      "minecraft:custom_data": {
+        "hastecake": true
+      },
+      "minecraft:item_name": {
+        "translate": "item.hastecake.haste_cake",
+        "fallback": "Haste Cake",
+        "color": "white"
+      },
+      "minecraft:food": {
+        "nutrition": 2,
+        "saturation": 2,
+        "can_always_eat": true
+      },
+      "minecraft:item_model": "hastecake:haste_cake"
+    },
+    "count": 4
+  }
+}
